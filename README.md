@@ -18,44 +18,24 @@
   <a href="https://discord.com/users/612532963938271232"><img src="https://img.shields.io/badge/Discord-shebyyy-5865F2?logo=discord&logoColor=white&style=flat-square" /></a>
 </p>
 
-<p align="center"><b>Core</b></p>
-
 <p align="center">
-  <img height="120" src="https://github-stats-extended.vercel.app/api/pin?username=Shebyyy&repo=watchium&hide_border=true&theme=transparent&text_color=9e9e9e&icon_color=9e9e9e" />
-  <img height="120" src="https://github-stats-extended.vercel.app/api/pin?username=commentum&repo=commentum-v2&hide_border=true&theme=transparent&text_color=9e9e9e&icon_color=9e9e9e" />
-</p>
-
-<p align="center"><b>AnymeX</b></p>
-
-<p align="center">
-  <img height="120" src="https://github-stats-extended.vercel.app/api/pin?username=Shebyyy&repo=AnymeX-Preview&hide_border=true&theme=transparent&text_color=9e9e9e&icon_color=9e9e9e" />
-  <img height="120" src="https://github-stats-extended.vercel.app/api/pin?username=Shebyyy&repo=AnymeX&hide_border=true&theme=transparent&text_color=9e9e9e&icon_color=9e9e9e" />
+  <b>Core</b><br />
+  <a href="https://github.com/Shebyyy/watchium">watchium</a> · <a href="https://github.com/commentum/commentum-v2">commentum-v2</a>
 </p>
 
 <p align="center">
-  <img height="120" src="https://github-stats-extended.vercel.app/api/pin?username=Shebyyy&repo=AnymeX-Desk&hide_border=true&theme=transparent&text_color=9e9e9e&icon_color=9e9e9e" />
-  <img height="120" src="https://github-stats-extended.vercel.app/api/pin?username=Shebyyy&repo=AnymeX-themes&hide_border=true&theme=transparent&text_color=9e9e9e&icon_color=9e9e9e" />
+  <b>AnymeX</b><br />
+  <a href="https://github.com/Shebyyy/AnymeX-Preview">AnymeX-Preview</a> · <a href="https://github.com/Shebyyy/AnymeX">AnymeX</a> · <a href="https://github.com/Shebyyy/AnymeX-Desk">AnymeX-Desk</a> · <a href="https://github.com/Shebyyy/AnymeX-themes">AnymeX-themes</a> · <a href="https://github.com/Shebyyy/AnymeX-Guides">AnymeX-Guides</a>
 </p>
 
 <p align="center">
-  <img height="120" src="https://github-stats-extended.vercel.app/api/pin?username=Shebyyy&repo=AnymeX-Guides&hide_border=true&theme=transparent&text_color=9e9e9e&icon_color=9e9e9e" />
-</p>
-
-<p align="center"><b>Dartotsu</b></p>
-
-<p align="center">
-  <img height="120" src="https://github-stats-extended.vercel.app/api/pin?username=Shebyyy&repo=Dartotsu&hide_border=true&theme=transparent&text_color=9e9e9e&icon_color=9e9e9e" />
-</p>
-
-<p align="center"><b>Forks</b></p>
-
-<p align="center">
-  <img height="120" src="https://github-stats-extended.vercel.app/api/pin?username=Shebyyy&repo=animestream&hide_border=true&theme=transparent&text_color=9e9e9e&icon_color=9e9e9e" />
-  <img height="120" src="https://github-stats-extended.vercel.app/api/pin?username=Shebyyy&repo=Azyx&hide_border=true&theme=transparent&text_color=9e9e9e&icon_color=9e9e9e" />
+  <b>Dartotsu</b><br />
+  <a href="https://github.com/Shebyyy/Dartotsu">Dartotsu</a>
 </p>
 
 <p align="center">
-  <img height="120" src="https://github-stats-extended.vercel.app/api/pin?username=Shebyyy&repo=ShonenX&hide_border=true&theme=transparent&text_color=9e9e9e&icon_color=9e9e9e" />
+  <b>Forks</b><br />
+  <a href="https://github.com/Shebyyy/animestream">animestream</a> · <a href="https://github.com/Shebyyy/Azyx">Azyx</a> · <a href="https://github.com/Shebyyy/ShonenX">ShonenX</a>
 </p>
 
 <p align="center">
