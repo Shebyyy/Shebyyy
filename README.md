@@ -1,10 +1,6 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&height=180&section=header&text=Sheby&fontSize=60&fontAlignY=35&color=gradient&animation=fadeIn" width="100%" />
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Nunito&size=22&pause=1200&color=9E9E9E&center=true&vCenter=true&width=560&lines=Computer+faculty;TallyPrime+%C2%B7+MS+Office+%C2%B7+Excel+%C2%B7+SAP+FICO;Testing+anime+apps+on+Windows+%C2%B7+Android+%C2%B7+Linux" />
-</p>
-
-<p align="center">
   <img src="https://img.shields.io/badge/Windows-0078D6?logo=windows&logoColor=white&style=flat-square" />
   <img src="https://img.shields.io/badge/Android-3DDC84?logo=android&logoColor=white&style=flat-square" />
   <img src="https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black&style=flat-square" />
