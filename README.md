@@ -1,7 +1,12 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&height=180&section=header&text=Sheby&fontSize=60&fontAlignY=35&color=gradient&animation=fadeIn" width="100%" />
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=windows,android,linux" alt="windows, android, linux" />
+  <img height="28" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/windows8/windows8-original.svg" alt="windows" />
+  <img height="28" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/android/android-original.svg" alt="android" />
+  <img height="28" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" alt="linux" />
+</p>
+
+<p align="center">
   <a href="https://t.me/ASheby"><img src="https://cdn.simpleicons.org/telegram/26A5E4" height="28" alt="telegram" /></a>
   <a href="https://discord.com/users/612532963938271232"><img src="https://cdn.simpleicons.org/discord/5865F2" height="28" alt="discord" /></a>
 </p>
