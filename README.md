@@ -1,11 +1,9 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&height=180&section=header&text=Sheby&fontSize=60&fontAlignY=35&color=gradient&animation=fadeIn" width="100%" />
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Windows-0078D6?logo=windows&logoColor=white&style=flat-square" />
-  <img src="https://img.shields.io/badge/Android-3DDC84?logo=android&logoColor=white&style=flat-square" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black&style=flat-square" />
-  <a href="https://t.me/ASheby"><img src="https://img.shields.io/badge/Telegram-@ASheby-26A5E4?logo=telegram&logoColor=white&style=flat-square" /></a>
-  <a href="https://discord.com/users/612532963938271232"><img src="https://img.shields.io/badge/Discord-shebyyy-5865F2?logo=discord&logoColor=white&style=flat-square" /></a>
+  <img src="https://skillicons.dev/icons?i=windows,android,linux" alt="windows, android, linux" />
+  <a href="https://t.me/ASheby"><img src="https://cdn.simpleicons.org/telegram/26A5E4" height="28" alt="telegram" /></a>
+  <a href="https://discord.com/users/612532963938271232"><img src="https://cdn.simpleicons.org/discord/5865F2" height="28" alt="discord" /></a>
 </p>
 
 <p align="center">
