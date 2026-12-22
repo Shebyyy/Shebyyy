@@ -47,7 +47,7 @@
   <a href="https://github.com/Shebyyy/Dartotsu"><img height="110" src="https://github-stats-extended.vercel.app/api/pin?username=Shebyyy&repo=Dartotsu&hide_border=true&bg_color=00000000&title_color=9e9e9e&text_color=9e9e9e&icon_color=9e9e9e" /></a>
 </p>
 
-<p align="center"><b>Forks</b></p>
+<p align="center"><b>More</b></p>
 
 <p align="center">
   <a href="https://github.com/Shebyyy/animestream"><img height="110" src="https://github-stats-extended.vercel.app/api/pin?username=Shebyyy&repo=animestream&hide_border=true&bg_color=00000000&title_color=9e9e9e&text_color=9e9e9e&icon_color=9e9e9e" /></a>
