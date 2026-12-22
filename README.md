@@ -23,13 +23,17 @@
   <a href="https://github.com/RyanYuuki/AnymeX"><img width="380" src="https://github-stats-extended.vercel.app/api/pin?username=RyanYuuki&repo=AnymeX&hide_border=true&bg_color=00000000&title_color=9e9e9e&text_color=9e9e9e&icon_color=9e9e9e" /></a>
 </p>
 
+<p align="center">
+  <a href="https://github.com/Shebyyy/watchium"><img width="380" src="https://github-stats-extended.vercel.app/api/pin?username=Shebyyy&repo=watchium&hide_border=true&bg_color=00000000&title_color=9e9e9e&text_color=9e9e9e&icon_color=9e9e9e" /></a>
+  <a href="https://github.com/commentum/commentum-v2"><img width="380" src="https://github-stats-extended.vercel.app/api/pin?username=commentum&repo=commentum-v2&hide_border=true&bg_color=00000000&title_color=9e9e9e&text_color=9e9e9e&icon_color=9e9e9e" /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/aayush2622/Dartotsu"><img width="380" src="https://github-stats-extended.vercel.app/api/pin?username=aayush2622&repo=Dartotsu&hide_border=true&bg_color=00000000&title_color=9e9e9e&text_color=9e9e9e&icon_color=9e9e9e" /></a>
+</p>
+
 <details>
   <summary><img src="https://img.shields.io/badge/More_projects-%E2%96%BE-9e9e9e?style=flat-square" /></summary>
-
-  <p align="center">
-    <a href="https://github.com/Shebyyy/watchium"><img width="380" src="https://github-stats-extended.vercel.app/api/pin?username=Shebyyy&repo=watchium&hide_border=true&bg_color=00000000&title_color=9e9e9e&text_color=9e9e9e&icon_color=9e9e9e" /></a>
-    <a href="https://github.com/commentum/commentum-v2"><img width="380" src="https://github-stats-extended.vercel.app/api/pin?username=commentum&repo=commentum-v2&hide_border=true&bg_color=00000000&title_color=9e9e9e&text_color=9e9e9e&icon_color=9e9e9e" /></a>
-  </p>
 
   <p align="center">
     <a href="https://github.com/Shebyyy/AnymeX-Desk"><img width="380" src="https://github-stats-extended.vercel.app/api/pin?username=Shebyyy&repo=AnymeX-Desk&hide_border=true&bg_color=00000000&title_color=9e9e9e&text_color=9e9e9e&icon_color=9e9e9e" /></a>
@@ -38,7 +42,6 @@
 
   <p align="center">
     <a href="https://github.com/Shebyyy/AnymeX-Guides"><img width="380" src="https://github-stats-extended.vercel.app/api/pin?username=Shebyyy&repo=AnymeX-Guides&hide_border=true&bg_color=00000000&title_color=9e9e9e&text_color=9e9e9e&icon_color=9e9e9e" /></a>
-    <a href="https://github.com/aayush2622/Dartotsu"><img width="380" src="https://github-stats-extended.vercel.app/api/pin?username=aayush2622&repo=Dartotsu&hide_border=true&bg_color=00000000&title_color=9e9e9e&text_color=9e9e9e&icon_color=9e9e9e" /></a>
   </p>
 </details>
 
