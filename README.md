@@ -1,53 +1,45 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&height=180&section=header&text=Sheby&fontSize=60&fontAlignY=35&color=gradient&animation=fadeIn" width="100%" />
+<p align="center"><img width="80%" src="https://capsule-render.vercel.app/api?type=waving&height=180&section=header&text=Sheby&fontSize=60&fontAlignY=35&color=gradient&animation=fadeIn" /></p>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Nunito&size=22&pause=1200&color=9E9E9E&center=true&vCenter=true&width=560&lines=Computer+faculty;TallyPrime+%C2%B7+MS+Office+%C2%B7+Excel+%C2%B7+SAP+FICO;Testing+anime+apps+on+Windows+%C2%B7+Android+%C2%B7+Linux" />
-</p>
+<br />
 
-<p align="center">Computer faculty from India. I teach accounting software by day, and test anime apps on Windows, Android and Linux the rest of the time.</p>
+Computer faculty from India.
 
-<p align="center"><b>Teaching</b> · TallyPrime, MS Office, Excel, SAP FICO, Zoho Books</p>
+**About me**
 
-<p align="center"><b>Currently</b> · AnymeX builds and watch-together tooling</p>
+- 📚 I teach TallyPrime, MS Office, Excel, SAP FICO and Zoho Books
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Windows-0078D6?logo=windows&logoColor=white&style=flat-square" />
-  <img src="https://img.shields.io/badge/Android-3DDC84?logo=android&logoColor=white&style=flat-square" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black&style=flat-square" />
-  <a href="https://t.me/ASheby"><img src="https://img.shields.io/badge/Telegram-@ASheby-26A5E4?logo=telegram&logoColor=white&style=flat-square" /></a>
-  <a href="https://discord.com/users/612532963938271232"><img src="https://img.shields.io/badge/Discord-shebyyy-5865F2?logo=discord&logoColor=white&style=flat-square" /></a>
-</p>
+- 📱 I test anime apps on Windows, Android and Linux
 
-<p align="center">
-  <a href="https://github.com/Shebyyy/AnymeX-Preview"><img width="380" src="https://github-stats-extended.vercel.app/api/pin?username=Shebyyy&repo=AnymeX-Preview&hide_border=true&bg_color=00000000&title_color=9e9e9e&text_color=9e9e9e&icon_color=9e9e9e" /></a>
-  <a href="https://github.com/RyanYuuki/AnymeX"><img width="380" src="https://github-stats-extended.vercel.app/api/pin?username=RyanYuuki&repo=AnymeX&hide_border=true&bg_color=00000000&title_color=9e9e9e&text_color=9e9e9e&icon_color=9e9e9e" /></a>
-</p>
+- 🎬 Anime addict - more into exploring and testing anime-related apps
 
-<p align="center">
-  <a href="https://github.com/Shebyyy/watchium"><img width="380" src="https://github-stats-extended.vercel.app/api/pin?username=Shebyyy&repo=watchium&hide_border=true&bg_color=00000000&title_color=9e9e9e&text_color=9e9e9e&icon_color=9e9e9e" /></a>
-  <a href="https://github.com/commentum/commentum-v2"><img width="380" src="https://github-stats-extended.vercel.app/api/pin?username=commentum&repo=commentum-v2&hide_border=true&bg_color=00000000&title_color=9e9e9e&text_color=9e9e9e&icon_color=9e9e9e" /></a>
-</p>
+- 💬 Ask me anything [here](https://github.com/Shebyyy/Shebyyy/issues)
 
-<p align="center">
-  <a href="https://github.com/aayush2622/Dartotsu"><img width="380" src="https://github-stats-extended.vercel.app/api/pin?username=aayush2622&repo=Dartotsu&hide_border=true&bg_color=00000000&title_color=9e9e9e&text_color=9e9e9e&icon_color=9e9e9e" /></a>
-</p>
+<img src="https://skillicons.dev/icons?i=windows,android,linux" alt="windows, android, linux" />
 
-<p align="center">
-  <a href="https://github.com/Shebyyy/AnymeX-Desk"><img width="380" src="https://github-stats-extended.vercel.app/api/pin?username=Shebyyy&repo=AnymeX-Desk&hide_border=true&bg_color=00000000&title_color=9e9e9e&text_color=9e9e9e&icon_color=9e9e9e" /></a>
-  <a href="https://github.com/Shebyyy/AnymeX-themes"><img width="380" src="https://github-stats-extended.vercel.app/api/pin?username=Shebyyy&repo=AnymeX-themes&hide_border=true&bg_color=00000000&title_color=9e9e9e&text_color=9e9e9e&icon_color=9e9e9e" /></a>
-</p>
+| <a href="https://github.com/Shebyyy"><img align="center" src="https://github-stats-extended.vercel.app/api?username=Shebyyy&show_icons=true&hide_title=true&hide_border=true&theme=transparent&text_color=9e9e9e&icon_color=9e9e9e" alt="Sheby's github stats" /></a> | <a href="https://github.com/Shebyyy"><img align="center" src="https://github-stats-extended.vercel.app/api/top-langs?username=Shebyyy&layout=compact&hide_title=true&hide_border=true&theme=transparent&text_color=9e9e9e" alt="top languages" /></a> |
+| ------------- | ------------- |
 
-<p align="center">
-  <a href="https://github.com/Shebyyy/AnymeX-Guides"><img width="380" src="https://github-stats-extended.vercel.app/api/pin?username=Shebyyy&repo=AnymeX-Guides&hide_border=true&bg_color=00000000&title_color=9e9e9e&text_color=9e9e9e&icon_color=9e9e9e" /></a>
-</p>
+#### Top Repositories
 
-<p align="center">
-  <img height="150" src="https://github-stats-extended.vercel.app/api?username=Shebyyy&show_icons=true&hide_title=true&hide_border=true&theme=transparent&text_color=9e9e9e&icon_color=9e9e9e" />
-  <img height="150" src="https://streak-stats.demolab.com?user=Shebyyy&theme=transparent&hide_border=true&sideNums=9e9e9e&sideLabels=9e9e9e&dates=9e9e9e&currStreakNum=9e9e9e&ring=9e9e9e&fire=9e9e9e&currStreakLabel=9e9e9e" />
-</p>
+<a href="https://github.com/Shebyyy/AnymeX-Preview">
+  <img align="center" src="https://github-stats-extended.vercel.app/api/pin?username=Shebyyy&repo=AnymeX-Preview&hide_border=true&bg_color=00000000&title_color=9e9e9e&text_color=9e9e9e&icon_color=9e9e9e" />
+</a>
+<a href="https://github.com/RyanYuuki/AnymeX">
+  <img align="center" src="https://github-stats-extended.vercel.app/api/pin?username=RyanYuuki&repo=AnymeX&hide_border=true&bg_color=00000000&title_color=9e9e9e&text_color=9e9e9e&icon_color=9e9e9e" />
+</a>
+<a href="https://github.com/Shebyyy/watchium">
+  <img align="center" src="https://github-stats-extended.vercel.app/api/pin?username=Shebyyy&repo=watchium&hide_border=true&bg_color=00000000&title_color=9e9e9e&text_color=9e9e9e&icon_color=9e9e9e" />
+</a>
+<a href="https://github.com/commentum/commentum-v2">
+  <img align="center" src="https://github-stats-extended.vercel.app/api/pin?username=commentum&repo=commentum-v2&hide_border=true&bg_color=00000000&title_color=9e9e9e&text_color=9e9e9e&icon_color=9e9e9e" />
+</a>
 
-<p align="center">
-  <img height="150" src="https://github-stats-extended.vercel.app/api/top-langs?username=Shebyyy&layout=compact&hide_title=true&hide_border=true&theme=transparent&text_color=9e9e9e" />
-</p>
+<br />
+<br />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=gradient" width="100%" />
+<a href="https://t.me/ASheby">
+  <img src="https://img.shields.io/badge/Telegram-@ASheby-26A5E4?logo=telegram&logoColor=white&style=flat-square" />
+</a>
+<a href="https://discord.com/users/612532963938271232">
+  <img src="https://img.shields.io/badge/Discord-shebyyy-5865F2?logo=discord&logoColor=white&style=flat-square" />
+</a>
