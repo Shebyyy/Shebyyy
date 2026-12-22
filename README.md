@@ -32,15 +32,6 @@
   <a href="https://github.com/Shebyyy/AnymeX"><img height="110" src="https://github-stats-extended.vercel.app/api/pin?username=Shebyyy&repo=AnymeX&hide_border=true&bg_color=00000000&title_color=9e9e9e&text_color=9e9e9e&icon_color=9e9e9e" /></a>
 </p>
 
-<p align="center">
-  <a href="https://github.com/Shebyyy/AnymeX-Desk"><img height="110" src="https://github-stats-extended.vercel.app/api/pin?username=Shebyyy&repo=AnymeX-Desk&hide_border=true&bg_color=00000000&title_color=9e9e9e&text_color=9e9e9e&icon_color=9e9e9e" /></a>
-  <a href="https://github.com/Shebyyy/AnymeX-themes"><img height="110" src="https://github-stats-extended.vercel.app/api/pin?username=Shebyyy&repo=AnymeX-themes&hide_border=true&bg_color=00000000&title_color=9e9e9e&text_color=9e9e9e&icon_color=9e9e9e" /></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/Shebyyy/AnymeX-Guides"><img height="110" src="https://github-stats-extended.vercel.app/api/pin?username=Shebyyy&repo=AnymeX-Guides&hide_border=true&bg_color=00000000&title_color=9e9e9e&text_color=9e9e9e&icon_color=9e9e9e" /></a>
-</p>
-
 <p align="center"><b>Dartotsu</b></p>
 
 <p align="center">
