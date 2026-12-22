@@ -13,25 +13,22 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Shebyyy/AnymeX-Preview"><img width="380" src="https://github-stats-extended.vercel.app/api/pin?username=Shebyyy&repo=AnymeX-Preview&theme=tokyonight&hide_border=true" /></a>
-  <a href="https://github.com/RyanYuuki/AnymeX"><img width="380" src="https://github-stats-extended.vercel.app/api/pin?username=RyanYuuki&repo=AnymeX&theme=tokyonight&hide_border=true" /></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/Shebyyy/watchium"><img width="380" src="https://github-stats-extended.vercel.app/api/pin?username=Shebyyy&repo=watchium&theme=tokyonight&hide_border=true" /></a>
   <a href="https://github.com/commentum/commentum-v2"><img width="380" src="https://github-stats-extended.vercel.app/api/pin?username=commentum&repo=commentum-v2&theme=tokyonight&hide_border=true" /></a>
+  <a href="https://github.com/Shebyyy/watchium"><img width="380" src="https://github-stats-extended.vercel.app/api/pin?username=Shebyyy&repo=watchium&theme=tokyonight&hide_border=true" /></a>
 </p>
 
 <p align="center">
+  <a href="https://github.com/RyanYuuki/AnymeX"><img width="380" src="https://github-stats-extended.vercel.app/api/pin?username=RyanYuuki&repo=AnymeX&theme=tokyonight&hide_border=true" /></a>
   <a href="https://github.com/aayush2622/Dartotsu"><img width="380" src="https://github-stats-extended.vercel.app/api/pin?username=aayush2622&repo=Dartotsu&theme=tokyonight&hide_border=true" /></a>
 </p>
 
 <p align="center">
+  <a href="https://github.com/Shebyyy/AnymeX-Preview"><img width="380" src="https://github-stats-extended.vercel.app/api/pin?username=Shebyyy&repo=AnymeX-Preview&theme=tokyonight&hide_border=true" /></a>
   <a href="https://github.com/Shebyyy/AnymeX-Desk"><img width="380" src="https://github-stats-extended.vercel.app/api/pin?username=Shebyyy&repo=AnymeX-Desk&theme=tokyonight&hide_border=true" /></a>
-  <a href="https://github.com/Shebyyy/AnymeX-themes"><img width="380" src="https://github-stats-extended.vercel.app/api/pin?username=Shebyyy&repo=AnymeX-themes&theme=tokyonight&hide_border=true" /></a>
 </p>
 
 <p align="center">
+  <a href="https://github.com/Shebyyy/AnymeX-themes"><img width="380" src="https://github-stats-extended.vercel.app/api/pin?username=Shebyyy&repo=AnymeX-themes&theme=tokyonight&hide_border=true" /></a>
   <a href="https://github.com/Shebyyy/AnymeX-Guides"><img width="380" src="https://github-stats-extended.vercel.app/api/pin?username=Shebyyy&repo=AnymeX-Guides&theme=tokyonight&hide_border=true" /></a>
 </p>
 
