@@ -23,31 +23,20 @@
   <a href="https://github.com/commentum/commentum-v2"><img width="380" src="https://github-stats-extended.vercel.app/api/pin?username=commentum&repo=commentum-v2&hide_border=true&bg_color=00000000&title_color=9e9e9e&text_color=9e9e9e&icon_color=9e9e9e" /></a>
 </p>
 
-<details open>
-  <summary><b>AnymeX</b></summary>
+<p align="center">
+  <a href="https://github.com/Shebyyy/AnymeX-Preview"><img width="380" src="https://github-stats-extended.vercel.app/api/pin?username=Shebyyy&repo=AnymeX-Preview&hide_border=true&bg_color=00000000&title_color=9e9e9e&text_color=9e9e9e&icon_color=9e9e9e" /></a>
+  <a href="https://github.com/RyanYuuki/AnymeX"><img width="380" src="https://github-stats-extended.vercel.app/api/pin?username=RyanYuuki&repo=AnymeX&hide_border=true&bg_color=00000000&title_color=9e9e9e&text_color=9e9e9e&icon_color=9e9e9e" /></a>
+</p>
 
-  <p align="center">
-    <a href="https://github.com/Shebyyy/AnymeX-Preview"><img width="380" src="https://github-stats-extended.vercel.app/api/pin?username=Shebyyy&repo=AnymeX-Preview&hide_border=true&bg_color=00000000&title_color=9e9e9e&text_color=9e9e9e&icon_color=9e9e9e" /></a>
-    <a href="https://github.com/RyanYuuki/AnymeX"><img width="380" src="https://github-stats-extended.vercel.app/api/pin?username=RyanYuuki&repo=AnymeX&hide_border=true&bg_color=00000000&title_color=9e9e9e&text_color=9e9e9e&icon_color=9e9e9e" /></a>
-  </p>
+<p align="center">
+  <a href="https://github.com/Shebyyy/AnymeX-Desk"><img width="380" src="https://github-stats-extended.vercel.app/api/pin?username=Shebyyy&repo=AnymeX-Desk&hide_border=true&bg_color=00000000&title_color=9e9e9e&text_color=9e9e9e&icon_color=9e9e9e" /></a>
+  <a href="https://github.com/Shebyyy/AnymeX-themes"><img width="380" src="https://github-stats-extended.vercel.app/api/pin?username=Shebyyy&repo=AnymeX-themes&hide_border=true&bg_color=00000000&title_color=9e9e9e&text_color=9e9e9e&icon_color=9e9e9e" /></a>
+</p>
 
-  <p align="center">
-    <a href="https://github.com/Shebyyy/AnymeX-Desk"><img width="380" src="https://github-stats-extended.vercel.app/api/pin?username=Shebyyy&repo=AnymeX-Desk&hide_border=true&bg_color=00000000&title_color=9e9e9e&text_color=9e9e9e&icon_color=9e9e9e" /></a>
-    <a href="https://github.com/Shebyyy/AnymeX-themes"><img width="380" src="https://github-stats-extended.vercel.app/api/pin?username=Shebyyy&repo=AnymeX-themes&hide_border=true&bg_color=00000000&title_color=9e9e9e&text_color=9e9e9e&icon_color=9e9e9e" /></a>
-  </p>
-
-  <p align="center">
-    <a href="https://github.com/Shebyyy/AnymeX-Guides"><img width="380" src="https://github-stats-extended.vercel.app/api/pin?username=Shebyyy&repo=AnymeX-Guides&hide_border=true&bg_color=00000000&title_color=9e9e9e&text_color=9e9e9e&icon_color=9e9e9e" /></a>
-  </p>
-</details>
-
-<details>
-  <summary><b>Dartotsu</b></summary>
-
-  <p align="center">
-    <a href="https://github.com/aayush2622/Dartotsu"><img width="380" src="https://github-stats-extended.vercel.app/api/pin?username=aayush2622&repo=Dartotsu&hide_border=true&bg_color=00000000&title_color=9e9e9e&text_color=9e9e9e&icon_color=9e9e9e" /></a>
-  </p>
-</details>
+<p align="center">
+  <a href="https://github.com/Shebyyy/AnymeX-Guides"><img width="380" src="https://github-stats-extended.vercel.app/api/pin?username=Shebyyy&repo=AnymeX-Guides&hide_border=true&bg_color=00000000&title_color=9e9e9e&text_color=9e9e9e&icon_color=9e9e9e" /></a>
+  <a href="https://github.com/aayush2622/Dartotsu"><img width="380" src="https://github-stats-extended.vercel.app/api/pin?username=aayush2622&repo=Dartotsu&hide_border=true&bg_color=00000000&title_color=9e9e9e&text_color=9e9e9e&icon_color=9e9e9e" /></a>
+</p>
 
 <p align="center">
   <img height="150" src="https://github-stats-extended.vercel.app/api?username=Shebyyy&show_icons=true&hide_title=true&hide_border=true&theme=transparent&text_color=9e9e9e&icon_color=9e9e9e" />
