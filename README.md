@@ -12,8 +12,6 @@ Computer faculty from India.
 
 - 🎬 Anime addict - more into exploring and testing anime-related apps
 
-- 💬 Ask me anything [here](https://github.com/Shebyyy/Shebyyy/issues)
-
 <img src="https://skillicons.dev/icons?i=windows,android,linux" alt="windows, android, linux" />
 
 | <a href="https://github.com/Shebyyy"><img align="center" src="https://github-stats-extended.vercel.app/api?username=Shebyyy&show_icons=true&hide_title=true&hide_border=true&theme=transparent&text_color=9e9e9e&icon_color=9e9e9e" alt="Sheby's github stats" /></a> | <a href="https://github.com/Shebyyy"><img align="center" src="https://github-stats-extended.vercel.app/api/top-langs?username=Shebyyy&layout=compact&hide_title=true&hide_border=true&theme=transparent&text_color=9e9e9e" alt="top languages" /></a> |
