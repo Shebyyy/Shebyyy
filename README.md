@@ -47,17 +47,6 @@
   <a href="https://github.com/Shebyyy/Dartotsu"><img height="110" src="https://github-stats-extended.vercel.app/api/pin?username=Shebyyy&repo=Dartotsu&hide_border=true&bg_color=00000000&title_color=9e9e9e&text_color=9e9e9e&icon_color=9e9e9e" /></a>
 </p>
 
-<p align="center"><b>More</b></p>
-
-<p align="center">
-  <a href="https://github.com/Shebyyy/animestream"><img height="110" src="https://github-stats-extended.vercel.app/api/pin?username=Shebyyy&repo=animestream&hide_border=true&bg_color=00000000&title_color=9e9e9e&text_color=9e9e9e&icon_color=9e9e9e" /></a>
-  <a href="https://github.com/Shebyyy/Azyx"><img height="110" src="https://github-stats-extended.vercel.app/api/pin?username=Shebyyy&repo=Azyx&hide_border=true&bg_color=00000000&title_color=9e9e9e&text_color=9e9e9e&icon_color=9e9e9e" /></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/Shebyyy/ShonenX"><img height="110" src="https://github-stats-extended.vercel.app/api/pin?username=Shebyyy&repo=ShonenX&hide_border=true&bg_color=00000000&title_color=9e9e9e&text_color=9e9e9e&icon_color=9e9e9e" /></a>
-</p>
-
 <p align="center">
   <img height="150" src="https://github-stats-extended.vercel.app/api?username=Shebyyy&show_icons=true&hide_title=true&hide_border=true&theme=transparent&text_color=9e9e9e&icon_color=9e9e9e" />
   <img height="150" src="https://streak-stats.demolab.com?user=Shebyyy&theme=transparent&hide_border=true&sideNums=9e9e9e&sideLabels=9e9e9e&dates=9e9e9e&currStreakNum=9e9e9e&ring=9e9e9e&fire=9e9e9e&currStreakLabel=9e9e9e" />
