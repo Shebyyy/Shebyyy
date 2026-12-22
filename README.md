@@ -32,16 +32,14 @@
   <a href="https://github.com/aayush2622/Dartotsu"><img width="380" src="https://github-stats-extended.vercel.app/api/pin?username=aayush2622&repo=Dartotsu&hide_border=true&bg_color=00000000&title_color=9e9e9e&text_color=9e9e9e&icon_color=9e9e9e" /></a>
 </p>
 
-<details>
-  <summary><b>More projects</b></summary>
+<p align="center">
+  <a href="https://github.com/Shebyyy/AnymeX-Desk"><img width="380" src="https://github-stats-extended.vercel.app/api/pin?username=Shebyyy&repo=AnymeX-Desk&hide_border=true&bg_color=00000000&title_color=9e9e9e&text_color=9e9e9e&icon_color=9e9e9e" /></a>
+  <a href="https://github.com/Shebyyy/AnymeX-themes"><img width="380" src="https://github-stats-extended.vercel.app/api/pin?username=Shebyyy&repo=AnymeX-themes&hide_border=true&bg_color=00000000&title_color=9e9e9e&text_color=9e9e9e&icon_color=9e9e9e" /></a>
+</p>
 
-  | Project | Language | Stars |
-  | :-- | :-- | --: |
-  | [AnymeX-Desk](https://github.com/Shebyyy/AnymeX-Desk) | <img src="https://img.shields.io/github/languages/top/Shebyyy/AnymeX-Desk?style=flat-square&color=9e9e9e" /> | <img src="https://img.shields.io/github/stars/Shebyyy/AnymeX-Desk?style=flat-square&color=9e9e9e" /> |
-  | [AnymeX-themes](https://github.com/Shebyyy/AnymeX-themes) | <img src="https://img.shields.io/github/languages/top/Shebyyy/AnymeX-themes?style=flat-square&color=9e9e9e" /> | <img src="https://img.shields.io/github/stars/Shebyyy/AnymeX-themes?style=flat-square&color=9e9e9e" /> |
-  | [AnymeX-Guides](https://github.com/Shebyyy/AnymeX-Guides) | <img src="https://img.shields.io/github/languages/top/Shebyyy/AnymeX-Guides?style=flat-square&color=9e9e9e" /> | <img src="https://img.shields.io/github/stars/Shebyyy/AnymeX-Guides?style=flat-square&color=9e9e9e" /> |
-
-</details>
+<p align="center">
+  <a href="https://github.com/Shebyyy/AnymeX-Guides"><img width="380" src="https://github-stats-extended.vercel.app/api/pin?username=Shebyyy&repo=AnymeX-Guides&hide_border=true&bg_color=00000000&title_color=9e9e9e&text_color=9e9e9e&icon_color=9e9e9e" /></a>
+</p>
 
 <p align="center">
   <img height="150" src="https://github-stats-extended.vercel.app/api?username=Shebyyy&show_icons=true&hide_title=true&hide_border=true&theme=transparent&text_color=9e9e9e&icon_color=9e9e9e" />
